@@ -1,0 +1,13 @@
+import java.util.Scanner;
+public class Sum {
+public static void main(String[] args) {
+  Scanner input = new Scanner( System.in);
+  System.out.println(" welcome to our Calculator");
+  System.out.print(" please enter the first no:");
+  int firstNum = input.nextInt();
+  System.out.print("Now please enter the second no.:");
+  int secondNum = input.nextInt();
+  int sum= firstNum + secondNum;
+  System.out.println(" Sum of your nos. is :" +sum); 
+}
+}
